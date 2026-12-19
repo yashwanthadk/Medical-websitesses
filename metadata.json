@@ -1,0 +1,6 @@
+{
+  "name": "Medical Report Analyzer",
+  "description": "An informational web app that helps adults understand the printed terminology in their blood, X-ray, and ECG reports in plain language. Not a diagnostic tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
